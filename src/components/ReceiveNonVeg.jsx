@@ -13,7 +13,7 @@ function ReceiveNonVeg() {
         {items.map((i) => (
           <div className="food-card" key={i.name}>
             <h3>{i.name}</h3>
-            <p className="price">Price: {i.price} INR | Quantity: {i.qty}</p>
+            {/* <p className="price">Price: {i.price} INR | Quantity: {i.qty}</p> */}
             <button>Buy Now</button>
           </div>
         ))}
